@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InAmigos Foundation</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* NAVBAR */
+nav {
+    background: #2c3e50;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #1abc9c;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+header h1 {
+    font-size: 40px;
+}
+
+/* SECTIONS */
+section {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* PROJECT CARDS */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.card {
+    flex: 1 1 30%;
+    background: #ecf0f1;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* GALLERY */
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* CTA */
+.cta {
+    background: #27ae60;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+.cta button {
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #27ae60;
+    font-size: 16px;
+    cursor: pointer;
+}
+.cta button:hover {
+    background: #ddd;
+}
+
+/* FOOTER */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media(max-width: 768px) {
+    .projects {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#impact">Impact</a>
+    <a href="#contact">Join Us</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>InAmigos Foundation</h1>
+    <p>Creating Awareness | Inspiring Change | Empowering Communities</p>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        InAmigos Foundation is a non-profit organization dedicated to creating
+        social impact through education, awareness campaigns, and community
+        development initiatives. Our mission is to empower individuals and uplift
+        communities by providing opportunities and resources for a better future.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Our Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Education Support</h3>
+            <p>Providing learning resources and mentorship to students.</p>
+        </div>
+        <div class="card">
+            <h3>Community Development</h3>
+            <p>Improving living standards in underprivileged areas.</p>
+        </div>
+        <div class="card">
+            <h3>Awareness Campaigns</h3>
+            <p>Spreading awareness about social issues and solutions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+    <h2>Our Impact</h2>
+    <p>
+        Through our initiatives, we have positively impacted communities by
+        improving access to education, promoting social awareness, and encouraging
+        volunteerism. Our goal is to create long-term, sustainable change.
+    </p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <h2>Gallery</h2>
+    <img src="https://inamigosfoundation.org.in/public/storage/gallery/1738054440.jpg">
+    <img src="https://inamigosfoundation.org.in/public/storage/gallery/1690908403.jpg">
+</section>
+
+<!-- CTA -->
+<div class="cta" id="contact">
+    <h2>Join Us Today!</h2>
+    <p>Be a part of the change and make a difference.</p>
+    <button>Volunteer Now</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 InAmigos Foundation | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
